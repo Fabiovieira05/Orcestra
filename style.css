@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --cor-primaria: #2EB600;
+    --cor-secundaria: #01571E;
+    --cor-terciaria: #FFFBDC;
+}
+body {
+  background-color: var(--cor-terciaria);
+  font-family: Arial, sans-serif;
+}
+
+h1, h2{
+    color: var(--cor-secundaria);
+}
+
+
+header{
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 2px solid var(--cor-secundaria);
+}
+
+header ul{
+    display: flex;
+    gap: 3rem;
+}
+
+header a {
+  text-decoration: none;
+  color: black;
+  background-color: var(--cor-primaria);
+  padding: 0.5rem 2rem;
+  border-radius: 0.7rem;
+}
+
+li {
+  list-style-type: none;
+}
+
+/* centralizar sections */
+
+section {
+  padding: 2rem;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+/* sections projetos */
+#projetos h2{
+    margin-bottom: 2rem;
+}
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+
+/* sections contato */
+
+#contato input, #contato textarea {
+  width: 30%;
+  padding: 0.5rem;
+  margin: 1rem 0;
+  border: 2px solid var(--cor-secundaria);
+  border-radius: 0.3rem;
+}
+
+#contato button {
+  background-color: var(--cor-primaria);
+  color: white;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-size: 2rem;
+}
+
+#painel-heroi button {
+  background-color: var(--cor-primaria);
+  color: white;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+
+footer{
+    text-align: center;
+    padding: 1rem 0;
+    background-color: var(--cor-secundaria);
+    color: white;
+    margin-top: 2rem;
+}
+
+
+@media screen and (max-width: 1660px) {
+    header p{
+        display: none;
+    }
+
+    header{
+        justify-content: center;
+        gap: 2rem;
+    }
+}
+@media screen and (max-width: 970px) {
+    header ul{
+        gap: 0;
+        
+    }
+    header a{
+        background-color: transparent;
+        padding: 0.5rem;
+        
+    }
+
+}
